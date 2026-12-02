@@ -1,8 +1,8 @@
 class Carrier < Formula
   desc "CLI and stdio MCP for MVNO/eSIM fleet control"
   homepage "https://mcp.carrier.llc"
-  url "https://registry.npmjs.org/@carrierllc/mcp/-/mcp-0.13.98.tgz"
-  sha256 "3c9ab346ccc72a16bceae6259fd1c2ee5de24ebe2c4303c71d711b3abdd3d9d6"
+  url "https://registry.npmjs.org/@carrierllc/mcp/-/mcp-0.13.99.tgz"
+  sha256 "7d0602bc83bfdfe1279e0af823d52e78b32ecf809a3371af8c951313370e727c"
   license "MIT"
 
   depends_on "node"
