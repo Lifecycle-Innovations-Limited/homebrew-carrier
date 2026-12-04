@@ -1,10 +1,20 @@
 # Roadmap: Homebrew Carrier Tap
 
+## Active Milestone: v1.2 — Growth + Operator Acquisition
+
+Phase 1 is executing with zero defined plans. The tap's release integrity, installation verification, and install guide are the three phases for this repository.
+
 ## Overview
 
 This tap is a thin distribution layer: the upstream `@carrierllc/mcp` release workflow publishes to npm, verifies the exact tarball, and opens a generated tap PR. The tap consumes that contract and never re-implements it. The journey runs in three steps. First, prove that the tap formula's version and SHA-256 match the published npm tarball and that the upstream-generated PR is the only update path (the core value). Next, prove the formula installs and that both `carrier` and `carrier-mcp` run, using Homebrew's own validation rather than syntax checks alone. Last, publish an accurate install guide whose trust steps and support claims cover only what has been verified, including the still-open question of Homebrew 5.x trust behavior. Each phase is useful on its own, and none touches the upstream workflow or its formula template.
 
 Scope note: `Formula/carrier.rb` is generated from an upstream template, so any validation this roadmap adds lives tap-side (CI or a maintainer command), not in the generated formula. If a change to the formula's own `test do` block is wanted, that is a request to the upstream repository, outside this roadmap.
+
+## Milestones
+
+| Version | Title | Status |
+|---------|-------|--------|
+| v1.2 | Growth + Operator Acquisition | Executing |
 
 ## Phases
 
@@ -63,6 +73,6 @@ Phases execute in numeric order: 1 → 2 → 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Release Integrity | 0/0 | Not started | - |
+| 1. Release Integrity | 0 defined | Executing, progress unmeasured | - |
 | 2. Verified Formula Install | 0/0 | Not started | - |
 | 3. Version-Correct Install Guide | 0/0 | Not started | - |
