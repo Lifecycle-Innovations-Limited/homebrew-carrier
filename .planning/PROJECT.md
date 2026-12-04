@@ -6,7 +6,11 @@ Homebrew tap for the Carrier CLI and the carrier-mcp stdio server (@carrierllc/m
 
 ## Core Value
 
-Tap releases track Carrier CLI/MCP releases under v1.2. Last delivery fact recorded by the Carrier coordinator: Homebrew tap PR #67 merged (carrier.llc .planning/STATE.md, 2026-12-02).
+Tap releases track Carrier CLI/MCP releases under v1.2. [Tap PR #68](https://github.com/Lifecycle-Innovations-Limited/homebrew-carrier/pull/68) merged the 0.13.99 formula, following [PR #67](https://github.com/Lifecycle-Innovations-Limited/homebrew-carrier/pull/67) for 0.13.98.
+
+## Requirements
+
+See [REQUIREMENTS.md](REQUIREMENTS.md). Phase 1 requirements will be recorded when the tap release work is planned.
 
 ## Entity
 
