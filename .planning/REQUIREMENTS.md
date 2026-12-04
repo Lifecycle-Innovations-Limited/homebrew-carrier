@@ -48,19 +48,19 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REL-01 | Pending | Pending |
-| REL-02 | Pending | Pending |
-| FORM-01 | Pending | Pending |
-| FORM-02 | Pending | Pending |
-| INST-01 | Pending | Pending |
-| INST-02 | Pending | Pending |
-| INST-03 | Pending | Pending |
+| REL-01 | Phase 1 | Pending |
+| REL-02 | Phase 1 | Pending |
+| FORM-01 | Phase 2 | Pending |
+| FORM-02 | Phase 2 | Pending |
+| INST-01 | Phase 3 | Pending |
+| INST-02 | Phase 3 | Pending |
+| INST-03 | Phase 3 | Pending |
 
 **Coverage:**
 - v1 requirements: 7 total
-- Mapped to phases: 0
-- Unmapped: 7 ⚠️
+- Mapped to phases: 7
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-12-04*
-*Last updated: 2026-12-04 after initial definition*
+*Last updated: 2026-12-04 after roadmap creation*
