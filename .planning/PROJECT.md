@@ -2,7 +2,7 @@
 
 ## What This Is
 
-This repository is the Homebrew tap for the Carrier CLI and `carrier-mcp` stdio server, distributed as `@carrierllc/mcp`. macOS users can add the tap, trust it in Homebrew 5+, and install `carrier`; the npm package remains available as a fallback.
+This repository is the Homebrew tap for the Carrier CLI and `carrier-mcp` stdio server, distributed as `@carrierllc/mcp`. macOS users can add the tap and install `carrier`; trust guidance follows the Homebrew version in use, and the npm package remains available as a fallback.
 
 ## Core Value
 
@@ -18,8 +18,8 @@ Every `@carrierllc/mcp` release is installable through Homebrew with a formula v
 
 - [ ] Every published `@carrierllc/mcp` release updates the tap formula automatically through the existing release workflow.
 - [ ] The formula records the published package version and a verified SHA-256 for its public npm tarball.
-- [ ] Users can install the current release on supported macOS and Homebrew 5+ after completing Homebrew's tap trust step.
-- [ ] The tap documents the trust step and the npm global-install fallback.
+- [ ] Users can install the current release on the supported macOS and Homebrew versions after following version-correct tap trust guidance.
+- [ ] The tap documents the supported Homebrew versions, applicable trust steps, and npm global-install fallback.
 
 ### Out of Scope
 
@@ -39,7 +39,7 @@ Every `@carrierllc/mcp` release is installable through Homebrew with a formula v
 
 ## Constraints
 
-- **Compatibility**: Support the existing macOS and Homebrew distribution contract, including Homebrew 5+'s trust requirement.
+- **Compatibility**: Support the stated macOS and Homebrew versions and document trust behavior accurately for each supported Homebrew version.
 - **Release integration**: Preserve the existing `@carrierllc/mcp` release-workflow contract.
 - **Scope**: Keep this tap minimal; product behavior belongs in the Carrier product repositories.
 - **Integrity**: Formula version and SHA must be derived from and verified against the published npm tarball.
@@ -51,7 +51,7 @@ Every `@carrierllc/mcp` release is installable through Homebrew with a formula v
 | One GSD project per repository | This tap needs its own requirements and phase tracking while remaining part of Carrier's broader milestone. | — Pending |
 | Update the formula only through the package release workflow | Avoids manual drift and keeps version and checksum aligned with each npm release. | — Pending |
 | Keep this repository distribution-only | Product features belong in `carrier-mcp` and `carrier-go`. | — Pending |
-| Treat Homebrew 5+ tap trust as part of the install path | Homebrew requires an explicit trust step for third-party formulae. | — Pending |
+| Make tap trust guidance version-aware | The research confirms a default trust change in Homebrew 6 and does not establish the same behavior for Homebrew 5.x. | — Pending |
 
 ## Evolution
 
