@@ -4,10 +4,10 @@ milestone: v1.2
 milestone_name: Growth + Operator Acquisition
 status: executing
 current_phase: 1
-current_phase_name: Tap releases
+current_phase_name: Release Integrity
 last_updated: "2026-12-04T11:12:44Z"
 progress:
-  total_phases: 1
+  total_phases: 3
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
@@ -21,11 +21,11 @@ progress:
 
 **v1.2 — Growth + Operator Acquisition** (executing)
 
-This repository prepares verified Homebrew releases for the Carrier CLI/MCP distribution path. The current release baseline is tap PR #68 for version 0.13.99.
+This repository is an additional GSD project in Amp project Carrier. The owning Carrier roadmap defines v1.2 Growth + Operator Acquisition across three phases; this repo focuses Phase 1: Release Integrity. The current release baseline is tap PR #68 for version 0.13.99.
 
 ## Current Phase
 
-Phase 1: Tap releases. No plans are defined yet. Plan progress is unmeasured.
+Phase 1: Release Integrity. No GSD plans are defined yet. Plan progress is unmeasured.
 
 ## Seed Stand
 
