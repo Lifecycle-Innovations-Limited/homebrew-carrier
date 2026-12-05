@@ -2,6 +2,10 @@
 
 ## Active Milestone: v1.2 — Growth + Operator Acquisition
 
+**Milestone progress:** 0/3 phases completed = 0%. Phase 1 is executing; Phases 2 and 3 are not started.
+
+**Plan-summary percentage:** undefined (0 completed / 0 total plans); no plan-based percentage is defined yet.
+
 Phase 1 is executing with zero defined plans. The tap's release integrity, installation verification, and install guide are the three phases for this repository.
 
 ## Overview

@@ -11,6 +11,8 @@ progress:
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
+  percent: null
+current_milestone_percent: 0
 ---
 
 # Homebrew Carrier Tap — Project State
@@ -21,11 +23,15 @@ progress:
 
 **v1.2 — Growth + Operator Acquisition** (executing)
 
+**Milestone progress:** 0/3 phases completed = 0%. Phase 1 is executing; Phases 2 and 3 are not started.
+
 This repository is an additional GSD project in Amp project Carrier. The owning Carrier roadmap defines v1.2 Growth + Operator Acquisition across three phases; this repo focuses Phase 1: Release Integrity. The current release baseline is tap PR #68 for version 0.13.99.
 
 ## Current Phase
 
-Phase 1: Release Integrity. No GSD plans are defined yet. Plan progress is unmeasured.
+Phase 1: Release Integrity. No GSD plans are defined yet.
+
+**Plan-summary percentage:** undefined (0 completed plans / 0 total plans); no plan-based percentage is defined yet.
 
 ## Seed Stand
 
