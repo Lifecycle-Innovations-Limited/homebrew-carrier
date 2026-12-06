@@ -5,13 +5,13 @@ milestone_name: Growth + Operator Acquisition
 status: executing
 current_phase: 1
 current_phase_name: Release Integrity
-last_updated: "2026-12-04T11:12:44Z"
+last_updated: "2026-12-06T22:46:00Z"
 progress:
   total_phases: 3
   completed_phases: 0
   total_plans: 0
   completed_plans: 0
-  percent: null
+  percent: 0
 current_milestone_percent: 0
 ---
 
@@ -31,7 +31,7 @@ This repository is an additional GSD project in Amp project Carrier. The owning 
 
 Phase 1: Release Integrity. No GSD plans are defined yet.
 
-**Plan-summary percentage:** undefined (0 completed plans / 0 total plans); no plan-based percentage is defined yet.
+**Total percent:** 0% (0 completed plans / 0 total plans; 0/3 phases completed). The plan-summary ratio is undefined because no plans exist, so the reported total percent is 0.
 
 ## Seed Stand
 
