@@ -8,6 +8,11 @@ on:
 permissions:
   contents: read
 
+# PE-58 (Sam, 2026-12-24): a newer commit on the same PR or branch cancels the older run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   test-bot:
     timeout-minutes: 60
